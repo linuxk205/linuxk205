@@ -1,0 +1,10 @@
+- Nikto v2.1.5/2.1.5
++ Target Host: scanme.nmap.org
++ Target Port: 80
++ GET /: The anti-clickjacking X-Frame-Options header is not present.
++ OPTIONS /: Allowed HTTP Methods: GET, HEAD, POST, OPTIONS
+- Nikto v2.1.5/2.1.5
++ Target Host: scanme.nmap.org
++ Target Port: 80
++ GET /: The anti-clickjacking X-Frame-Options header is not present.
++ OPTIONS /: Allowed HTTP Methods: GET, HEAD, POST, OPTIONS
